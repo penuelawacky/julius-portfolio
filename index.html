@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Julius Penuela — Virtual Assistant, Customer Support, Sales and Technical Support professional.">
+  <title>Julius Penuela | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress"></div>
+  <div class="noise"></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <header class="nav">
+    <a class="logo" href="#home">JW<span>.</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="assets/Julius-Penuela-Resume.pdf" target="_blank">Resume ↗</a>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-copy reveal">
+        
+        <h1>JULIUS<br><em>PENUELA</em></h1>
+        <p class="hero-text">Virtual Assistant · Customer Support · Sales · Technical Support · Computer Science Student</p>
+        <p class="hero-sub">I help customers and teams solve problems, communicate clearly, and turn good service into lasting relationships. Based in Silang, Cavite, with roots in Valenzuela City.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#experience">Explore my work <span>↓</span></a>
+          <a class="button ghost" href="mailto:penuelawacky@gmail.com">Let's connect ↗</a>
+        </div>
+      </div>
+      <div class="hero-photo reveal">
+        <div class="photo-frame">
+          <img src="assets/profile.png" alt="Julius Penuela">
+          <div class="photo-tag">PH · 2026</div>
+        </div>
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+      </div>
+      <div class="scroll-cue">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="section-label">01 / ABOUT</div>
+      <div class="about-grid">
+        <h2>People-first<br><span>problem solver.</span></h2>
+        <div>
+          <p class="lead">I'm a customer support and sales professional with experience across technical support, billing, retention, e-commerce, and virtual assistance.</p>
+          <p>My work has included remote troubleshooting, account support, customer retention, consultative sales, and personalized online engagement. I care about making complicated things easier for people, which is a surprisingly useful skill in a world that keeps inventing complicated things.</p>
+          <div class="stat-row">
+            <div><strong>5+</strong><span>Years across<br>support & sales</span></div>
+            <div><strong>C2</strong><span>EF SET English<br>Proficient</span></div>
+            <div><strong>360°</strong><span>Customer<br>experience mindset</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="journey" class="section journey">
+      <div class="section-label">02 / MY GEOGRAPHY</div>
+      <div class="journey-head">
+        <div>
+          <p class="eyebrow"><span></span> A LIFE IN MOTION</p>
+          <h2>Born here.<br><span>Built everywhere.</span></h2>
+        </div>
+        <p class="journey-intro">My story is a moving map: born in <strong>Las Piñas</strong>, raised with my parents in <strong>Valenzuela City</strong>, then moving with my family to <strong>Quezon Province</strong>. I later returned to a different part of Valenzuela to live alone and begin working at VXI in Bridgetown, then kept moving through Bulacan, Cavite, and Silang as work, school, and independence became part of the journey.</p>
+      </div>
+
+      <div class="geo-map geo-map-expanded" data-tilt>
+        <div class="map-grid"></div>
+        <div class="map-glow"></div>
+        <div class="geo-route-label">CLICK A STOP TO EXPLORE</div>
+        <svg class="route-map" viewBox="0 0 1000 520" role="img" aria-label="Interactive life journey from Las Piñas to Valenzuela, Quezon Province, back to Valenzuela, Bulacan, Cavite and Silang">
+          <defs>
+            <filter id="softGlow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <path class="route-base expanded-route" d="M105 85 C190 115, 270 150, 350 170 S475 225, 555 250 S455 300, 330 325 S450 365, 575 380 S720 420, 865 445"/>
+          <path class="route-progress expanded-route" d="M105 85 C190 115, 270 150, 350 170 S475 225, 555 250 S455 300, 330 325 S450 365, 575 380 S720 420, 865 445"/>
+          <g class="geo-stop active" data-place="laspinas"><circle cx="105" cy="85" r="9"/><text x="105" y="53" text-anchor="middle">LAS PIÑAS</text><text x="105" y="73" text-anchor="middle" class="sub">BORN</text></g>
+          <g class="geo-stop" data-place="valenzuela-family"><circle cx="350" cy="170" r="9"/><text x="350" y="137" text-anchor="middle">VALENZUELA</text><text x="350" y="157" text-anchor="middle" class="sub">WITH MY PARENTS</text></g>
+          <g class="geo-stop" data-place="quezon"><circle cx="555" cy="250" r="9"/><text x="555" y="218" text-anchor="middle">QUEZON PROVINCE</text><text x="555" y="238" text-anchor="middle" class="sub">MOVED WITH FAMILY</text></g>
+          <g class="geo-stop" data-place="valenzuela-alone"><circle cx="330" cy="325" r="9"/><text x="330" y="365" text-anchor="middle">VALENZUELA</text><text x="330" y="385" text-anchor="middle" class="sub">LIVED ALONE · VXI</text></g>
+          <g class="geo-stop" data-place="bulacan"><circle cx="575" cy="380" r="9"/><text x="575" y="420" text-anchor="middle">BULACAN</text><text x="575" y="440" text-anchor="middle" class="sub">TASKUS · ON MY OWN</text></g>
+          <g class="geo-stop" data-place="cavite"><circle cx="720" cy="420" r="9"/><text x="720" y="390" text-anchor="middle">CAVITE</text><text x="720" y="410" text-anchor="middle" class="sub">IQOR · COLLEGE</text></g>
+          <g class="geo-stop" data-place="silang"><circle cx="865" cy="445" r="9"/><text x="865" y="488" text-anchor="middle">SILANG, CAVITE</text><text x="865" y="508" text-anchor="middle" class="sub">ASURION · VA · NOW</text></g>
+          <circle class="geo-pulse" cx="105" cy="85" r="18"/><circle class="geo-pulse" cx="865" cy="445" r="18"/>
+        </svg>
+        <div class="geo-card geo-origin active" data-card="laspinas"><span class="geo-index">01</span><small>THE BEGINNING</small><h3>Las Piñas</h3><p>I was born in Las Piñas. This is where the journey started before life moved north and the map kept expanding.</p></div>
+        <div class="geo-card geo-extra" data-card="valenzuela-family"><span class="geo-index">02</span><small>GROWING UP</small><h3>Valenzuela City</h3><p>I moved to Valenzuela and lived there with my parents, growing up with family before the next move took us to Quezon Province.</p></div>
+        <div class="geo-card geo-extra" data-card="quezon"><span class="geo-index">03</span><small>WITH FAMILY</small><h3>Quezon Province</h3><p>We moved to Quezon Province as a family. Another change of place, another chapter of adapting to a different environment.</p></div>
+        <div class="geo-card geo-extra" data-card="valenzuela-alone"><span class="geo-index">04</span><small>FIRST STEP ALONE</small><h3>Valenzuela City · Gen T</h3><p>I moved again to a different part of Valenzuela, this time living alone to begin working at VXI Philippines in Bridgetown.</p></div>
+        <div class="geo-card geo-extra" data-card="bulacan"><span class="geo-index">05</span><small>INDEPENDENCE</small><h3>Bulacan</h3><p>I moved to Bulacan alone to become part of TaskUs, continuing to build work experience while learning more about independence.</p></div>
+        <div class="geo-card geo-extra" data-card="cavite"><span class="geo-index">06</span><small>WORK + SCHOOL</small><h3>Cavite</h3><p>I moved to Cavite to join iQor, start studying, and become a working student. Work and education began growing side by side.</p></div>
+        <div class="geo-card geo-current" data-card="silang"><span class="geo-index">07</span><small>CURRENT CHAPTER</small><h3>Silang, Cavite</h3><p>I moved to Silang to join Asurion as a Tech Coach. I am still here today, now working as a Virtual Assistant while continuing my Computer Science journey.</p></div>
+        <div class="geo-status"><span></span><b>JOURNEY STATUS</b><em>STILL MOVING</em></div>
+      </div>
+
+      <div class="journey-facts stagger journey-facts-expanded">
+        <div><span>01</span><b>THE MOVES</b><small>Las Piñas → Valenzuela → Quezon → Valenzuela → Bulacan → Cavite → Silang</small></div>
+        <div><span>02</span><b>LEARNING TO STAND ALONE</b><small>Living independently while starting work and building experience</small></div>
+        <div><span>03</span><b>WORK + EDUCATION</b><small>From VXI in Bridgetown and TaskUs to iQor, Asurion, and becoming a working student</small></div>
+      </div>
+    </section>
+
+    <section id="experience" class="section experience">
+      <div class="section-label">03 / EXPERIENCE</div>
+      <div class="section-heading">
+        <h2>Where I've<br><span>made an impact.</span></h2>
+        <p>A career built around solving customer problems, protecting relationships, and keeping operations moving.</p>
+      </div>
+      <div class="timeline">
+        <article class="job featured current-role">
+          <div class="job-date">AUG 2026 — PRESENT</div>
+          <div class="job-body">
+            <div class="job-top"><h3>Virtual Assistant</h3><span>07</span></div>
+            <h4>VA · Current Role</h4>
+            <ul>
+              <li>Providing ongoing virtual assistance and remote support for day-to-day business needs.</li>
+              <li>Managing communication, online tasks, and customer-focused activities with professionalism and attention to detail.</li>
+              <li>Balancing client responsibilities with continued development as a Computer Science student.</li>
+            </ul>
+          </div>
+        </article>
+        
+        <article class="job featured">
+          <div class="job-date">MAR 2026 — AUG 2026</div>
+          <div class="job-body">
+            <div class="job-top"><h3>Asurion Nuvali Philippines</h3><span>01</span></div>
+            <h4>Verizon Tech Coach</h4>
+            <ul>
+              <li>Diagnosed and resolved smartphone hardware, software, connectivity, and account-related issues through remote troubleshooting.</li>
+              <li>Promoted and sold Verizon Home Device Protection plans based on customer needs.</li>
+              <li>Delivered clear technical guidance and efficient issue resolution.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="job-date">JUN 2025 — JAN 2026</div>
+          <div class="job-body">
+            <div class="job-top"><h3>IQor Philippines</h3><span>02</span></div>
+            <h4>T-Mobile Technical Support · Customer Support</h4>
+            <ul>
+              <li>Assisted customers with technical issues and account changes affecting service.</li>
+              <li>Handled billing inquiries and disputes in compliance with company policies.</li>
+              <li>Recognized for accuracy, professionalism, and customer-first support.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="job-date">JUL 2024 — APR 2025</div>
+          <div class="job-body">
+            <div class="job-top"><h3>TaskUs Philippines</h3><span>03</span></div>
+            <h4>Vivint Smart Home Specialist · Retention & Loyalty</h4>
+            <ul>
+              <li>Provided solution-focused support for smart home troubleshooting, billing, and contract renewals.</li>
+              <li>Strengthened retention through renewals and long-term loyalty plans.</li>
+              <li>Built strong customer relationships through personalized assistance.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="job-date">JAN 2024 — JUN 2024</div>
+          <div class="job-body">
+            <div class="job-top"><h3>VXI Global Solutions</h3><span>04</span></div>
+            <h4>TEMU · Team Up, Price Down · Customer Support</h4>
+            <ul>
+              <li>Assisted customers with orders, product concerns, and logistics support.</li>
+              <li>Contributed to sales goals through accurate product information.</li>
+              <li>Maintained strong product knowledge for a smooth customer experience.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="job-date">MAR 2023 — JAN 2024</div>
+          <div class="job-body">
+            <div class="job-top"><h3>VXI Global Solutions</h3><span>05</span></div>
+            <h4>AT&T Mobility · Bridgetown · Customer Service · Sales · Technical Support</h4>
+            <ul>
+              <li>Managed customer accounts involving smartphones, internet services, and DIRECTV technical concerns.</li>
+              <li>Delivered resolutions through phone and digital support channels.</li>
+              <li>Met sales and service KPIs while maintaining customer satisfaction.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="job-date">FEB 2022 — APR 2023</div>
+          <div class="job-body">
+            <div class="job-top"><h3>Boese Virtual Assistant</h3><span>06</span></div>
+            <h4>Sales & Customer Engagement Specialist</h4>
+            <ul>
+              <li>Managed multiple client accounts using Fansly and Infloww for engagements.</li>
+              <li>Increased customer engagement and retention through personalized communication.</li>
+              <li>Generated revenue through consultative sales and relationship management.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section dual">
+      <div class="section-label">04 / TWO VERSIONS OF ME</div>
+      <div class="dual-heading">
+        <h2>Two sides.<br><span>One direction.</span></h2>
+        <p>My professional life and my Computer Science journey grow together. One keeps me grounded in real-world work, the other keeps me curious about what I can build next.</p>
+      </div>
+      <div class="dual-grid">
+        <article class="dual-card">
+          <div class="dual-number">01</div>
+          <div class="dual-icon">VA</div>
+          <h3>The Professional</h3>
+          <p>As a Virtual Assistant, I focus on communication, organization, customer engagement, problem solving, and getting the work done without needing a parade of instructions.</p>
+          <div class="dual-tags"><span>VIRTUAL ASSISTANCE</span><span>SUPPORT</span><span>SALES</span></div>
+        </article>
+        <article class="dual-card student">
+          <div class="dual-number">02</div>
+          <div class="dual-icon">&lt;/&gt;</div>
+          <h3>The Computer Science Student</h3>
+          <p>As a Computer Science student, I am developing my technical foundation through programming, problem solving, systems thinking, and hands-on projects while continuing to work professionally.</p>
+          <div class="dual-tags"><span>COMPUTER SCIENCE</span><span>PROGRAMMING</span><span>PROBLEM SOLVING</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <div class="section-label">05 / SKILLS</div>
+      <div class="skills-grid">
+        <div class="skill-intro"><h2>Built for<br><span>real work.</span></h2><p>My strengths sit at the intersection of communication, problem solving, sales, and technical support.</p></div>
+        <div class="skill-list">
+          <div class="skill"><span>01</span><h3>Customer Care & Service Excellence</h3><p>Clear communication, empathy, issue resolution and customer-first support.</p></div>
+          <div class="skill"><span>02</span><h3>Sales & Retention</h3><p>Consultative selling, relationship management, renewals and loyalty.</p></div>
+          <div class="skill"><span>03</span><h3>Technical & Billing Support</h3><p>Remote troubleshooting, account support, billing inquiries and disputes.</p></div>
+          <div class="skill"><span>04</span><h3>Data & Business Tools</h3><p>Data analysis, Salesforce and Microsoft Office applications.</p></div>
+        </div>
+      </div>
+      <div class="tool-strip"><span>SALESFORCE</span><span>MICROSOFT OFFICE</span><span>INFLOWW</span><span>FANSLY</span><span>REMOTE SUPPORT</span><span>CRM</span></div>
+    </section>
+
+    <section class="section education">
+      <div class="section-label">06 / EDUCATION</div>
+      <div class="education-grid">
+        <div><h2>Education &<br><span>certification.</span></h2></div>
+        <div class="edu-card"><small>2025 — 2026</small><h3>AISAT Dasmariñas</h3><p>College</p></div>
+        <div class="edu-card"><small>2021 — 2022</small><h3>Luis Palad Integrated High School</h3><p>Senior High School</p></div>
+        <div class="edu-card"><small>MAY 2025</small><h3>EF SET English Certificate</h3><p>C2 Proficient</p></div>
+      </div>
+    </section>
+
+    <section class="section now">
+      <div class="section-label">07 / CURRENTLY</div>
+      <div class="now-grid">
+        <div>
+          <p class="eyebrow"><span></span> THE SHORT VERSION</p>
+          <h2>Work.<br><span>Learn. Build.</span></h2>
+        </div>
+        <div class="now-copy">
+          <p class="lead">I'm building the next chapter from Silang, Cavite while continuing my Computer Science journey.</p>
+          <div class="now-list">
+            <div><span>BASE</span><strong>Silang, Cavite, Philippines</strong></div>
+            <div><span>ROOTS</span><strong>Valenzuela City, Philippines</strong></div>
+            <div><span>FOCUS</span><strong>Virtual Assistance · Support · Sales · Tech</strong></div>
+            <div><span>LEARNING</span><strong>Computer Science · Programming · Systems thinking</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="contact-inner">
+        <p class="eyebrow"><span></span> HAVE A PROJECT OR OPPORTUNITY?</p>
+        <h2>LET'S MAKE<br><em>IT WORK.</em></h2>
+        <p>For virtual assistance, customer support, sales, or technical support opportunities, get in touch.</p>
+        <a class="email" href="mailto:penuelawacky@gmail.com">penuelawacky@gmail.com <span>↗</span></a>
+        <div class="contact-meta"><span>PHILIPPINES</span><span>+63 995 713 3467</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>JULIUS PENUELA</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
